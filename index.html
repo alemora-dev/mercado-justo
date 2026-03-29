@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mercado Justo - Cifras del Agro</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <!-- Mapa Base -->
+  <div id="map"></div>
+
+  <!-- Panel de control flotante -->
+  <aside class="dashboard" id="main-dashboard">
+    <header class="dashboard-header">
+      <h1>Mercado Justo</h1>
+      <p>Monitor de precios mayoristas del agro colombiano en tiempo real.</p>
+    </header>
+
+    <div class="search-container">
+      <!-- input field -->
+      <input type="text" id="product-search" class="search-input" placeholder="Ej: Papa, Plátano, Cebolla..."
+        autocomplete="off" />
+    </div>
+
+    <!-- Área de resultados y tarjetas -->
+    <div class="results-container" id="results-panel">
+      <div class="empty-state">
+        Escribe un producto arriba para explorar su precio en las principales centrales de abasto.
+      </div>
+    </div>
+  </aside>
+
+  <script type="module" src="/main.js"></script>
+</body>
+
+</html>
